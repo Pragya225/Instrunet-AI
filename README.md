@@ -141,6 +141,6 @@ Overall            96.2%   96.1%    96.1%     6400
 
 **Pragya**  
 
-- 🔗 GitHub: [Pragya225](https://github.com/Pragya2257)  
+- 🔗 GitHub: [Pragya225](https://github.com/Pragya225)  
 - 🔗 LinkedIn: [Pragya Tyagi](https://www.linkedin.com/in/pragya-tyagi-b22581338) 
 ---
